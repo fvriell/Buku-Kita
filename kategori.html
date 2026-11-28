@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kategori - BukuKita</title>
+  <meta name="description" content="Jelajahi buku berdasarkan genre: fiksi, fantasi, self development, bisnis, teknologi, sains, komik, dan lainnya.">
+  <meta name="theme-color" content="#7a3f22">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237a3f22' d='M2 4h7a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5H2zM22 4h-7a3 3 0 0 0-3 3v13a2.5 2.5 0 0 1 2.5-2.5H22z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="kategori">
+  <div id="app-header"></div>
+
+  <main class="container">
+    <div class="page-title"><h1>Kategori Buku</h1><p>Pilih genre favoritmu, hanya buku dengan genre itu yang akan ditampilkan.</p></div>
+
+    <div class="cats" id="genre-tiles" style="margin-top:24px"></div>
+    <div id="genre-banner"></div>
+    <div class="toolbar">
+      <label class="tsearch"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input id="page-q" type="search" placeholder="Cari judul, penulis, atau kata kunci..." aria-label="Cari di halaman ini"></label>
+      <label class="sr-only" for="sort">Urutkan</label>
+      <select id="sort"><option value="populer">Urutkan: Populer</option><option value="nama">Judul A–Z</option><option value="murah">Harga terendah</option><option value="mahal">Harga tertinggi</option><option value="diskon">Diskon terbesar</option></select>
+      <button class="btn ghost sm" id="reset" type="button">Reset</button>
+    </div>
+    <p class="result-info" id="result-info" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <div id="app-footer"></div>
+  <noscript><p style="padding:20px;text-align:center">Aktifkan JavaScript untuk menggunakan BukuKita.</p></noscript>
+  <script src="data/books.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

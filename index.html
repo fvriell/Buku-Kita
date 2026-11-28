@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BukuKita - Toko Buku Online</title>
+  <meta name="description" content="Toko buku online dengan ribuan koleksi dari berbagai genre, harga terbaik, dan pengiriman cepat.">
+  <meta name="theme-color" content="#7a3f22">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237a3f22' d='M2 4h7a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5H2zM22 4h-7a3 3 0 0 0-3 3v13a2.5 2.5 0 0 1 2.5-2.5H22z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+  <div id="app-header"></div>
+
+  <section class="hero">
+    <div class="shelf"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="desk"></div>
+    <div class="hero-text">
+      <small>Selamat datang di BukuKita</small>
+      <h1>Buku-Buku Terbaik untuk Setiap Cerita Hidupmu</h1>
+      <p>Temukan koleksi buku dari berbagai genre, dengan harga terbaik dan pengiriman ke seluruh Indonesia.</p>
+      <a href="kategori.html" class="btn">Belanja Sekarang
+        <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <svg class="plant" viewBox="0 0 150 120" aria-hidden="true">
+      <g fill="#2f5d34">
+        <path d="M75 100 C40 90 20 60 30 30 C60 40 75 70 75 100Z"/>
+        <path d="M75 100 C110 85 130 55 120 25 C90 38 75 68 75 100Z" fill="#3b7040"/>
+        <path d="M75 100 C60 70 60 40 80 10 C95 40 90 70 75 100Z" fill="#285229"/>
+        <path d="M75 100 C45 100 15 90 5 70 C35 65 62 80 75 100Z" fill="#35683a"/>
+        <path d="M75 100 C105 100 135 92 146 72 C115 66 88 82 75 100Z" fill="#2f5d34"/>
+      </g>
+    </svg>
+    <div class="stack" aria-hidden="true">
+      <div class="book b1">Atomic Habits</div>
+      <div class="book b2">THE PSYCHOLOGY OF MONEY</div>
+      <div class="book b3">DEEP WORK</div>
+      <div class="book b4">Dune <small>Frank Herbert</small></div>
+    </div>
+    <div class="mug" aria-hidden="true">Better<br>Books<br>Better<br>Days<br>&#9786;</div>
+  </section>
+
+  <section class="perks" aria-label="Keunggulan">
+    <div class="perk"><svg class="i" viewBox="0 0 24 24"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><div><b>Kirim ke seluruh Indonesia</b><span>Lacak status pengiriman</span></div></div>
+    <div class="perk"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Belanja aman</b><span>Transfer, QRIS, atau COD</span></div></div>
+    <div class="perk"><svg class="i" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/></svg><div><b>Promo &amp; kupon</b><span>Diskon hingga 30%</span></div></div>
+    <div class="perk"><svg class="i" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><div><b>12 genre pilihan</b><span>Dari fiksi hingga sains</span></div></div>
+  </section>
+
+  <main>
+  <section class="section" aria-labelledby="h-genre">
+    <div class="sec-head"><h2 id="h-genre">Pilih Genre</h2><a href="kategori.html">Semua Kategori <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="cats" id="quick-genres"></div>
+  </section>
+
+  <section class="section" aria-labelledby="h-rec">
+    <div class="sec-head"><h2 id="h-rec">Rekomendasi Buku</h2><a href="kategori.html">Lihat Semua <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="slider">
+      <button class="arrow l" aria-label="Sebelumnya"><svg class="i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <div class="slider-track" id="rec-track"></div>
+      <button class="arrow r" aria-label="Berikutnya"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="home-title">
+    <div class="sec-head"><h2 id="home-title">Jelajahi Buku</h2><a id="home-more" href="kategori.html">Lihat Semua <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="cats" id="home-genres" style="margin-bottom:18px"></div>
+    <div class="grid" id="home-grid" aria-live="polite"></div>
+  </section>
+
+  <section class="section" aria-labelledby="h-promo">
+    <div class="sec-head"><h2 id="h-promo">Lagi Diskon</h2><a href="promo.html">Lihat Promo <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="grid g5" id="home-promo"></div>
+  </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <noscript><p style="padding:20px;text-align:center">Aktifkan JavaScript untuk menggunakan BukuKita.</p></noscript>
+  <script src="data/books.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
